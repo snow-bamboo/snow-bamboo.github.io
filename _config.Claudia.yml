@@ -5,7 +5,7 @@ user:
   name: snow-bamboo            # 会显示为 "snow-bamboo's blog"
   avatar: /images/avatar.png   # 头像，放到 source/images/avatar.jpg
   location: China
-  description: 记录学习与生活
+  description: 记录生活
   footnotes:                   # 可选脚注
 
 # 顶部导航菜单
